@@ -4,7 +4,7 @@ let getGenerated1 = document.getElementById("password1")
 let getGenerated2 = document.getElementById("password2")
 let lst = ''
 function generate(){
-    let len = 8;
+    let len = 15;
     let password1 = ""
     let password2 = ''
     for (let i = 0; i < len; i ++){
