@@ -1,0 +1,92 @@
+body {
+  
+    background: #1f2937;
+    font-family: "Orbitron", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+   
+}
+.main{
+margin: 30px 40px 50px 30px;
+ color: #EAEBEC;
+  font-weight: bold;
+  width: 800px;
+  height: 550px;
+  display: flex;
+  flex-direction: column;
+  margin-left: auto;
+  margin-right: auto;
+   
+}
+.passwordcontainer{
+    display: flex;
+     margin-left: 0px;
+    justify-content: space-between;
+
+     
+    
+   
+}
+.passwordcontainer > hr{
+    width: 446px;
+    margin-left: 0px;
+    display: flex;
+}
+
+h1{
+    color: #EAEBEC;
+}
+.btn {
+    background-color: #10B981;
+    color: #EAEBEC;
+    border: none;
+    border-radius: 5px;
+    padding: 9px 17px 9px 15px;
+    font-weight: bold;
+    margin-bottom: 35px;
+    margin-top: 30px;
+    width: 211px;
+    height: 39px;
+    
+}
+span{
+    color: #1EB97F;
+}
+.passwordcontainer > #password1, #password2{
+    color: #EAEBEC;
+     background-color: #273549;
+    border: none;
+    border-radius: 5px;
+    padding: 15px 3px 9px 15px;
+    font-weight: bolder;
+    margin-bottom: 35px;
+    margin-top: 30px;
+    width: 211px;
+    height: 39px;
+    
+}
+.copy-container{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 0;
+    
+
+}
+
+.copy-container> .copy {
+     color: #EAEBEC;
+     background-color: #273549;
+    border: none;
+    border-radius: 5px;
+    font-weight: bolder;
+    margin-bottom: 35px;
+    margin-top: 1px;
+    width: 211px;
+    height: 39px;
+}
+button:active{
+    scale: calc(0.95);
+}
+.hidden{
+    visibility: hidden;
+}

@@ -1,0 +1,31 @@
+<html>
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee+Spice&family=Happy+Monkey&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="main">
+        <h1>Generate a <br><span>random password</span> </h1>
+        <p>Never use an insecure password again.</p>
+        <button onclick="generate()" class="btn">Generate passwords </button>
+      
+        <div>
+            <!-- <p>password here</p> -->
+            <!-- <input type="password" id="password"> -->
+            <hr>
+        </div>
+        <div class="passwordcontainer">
+              
+        <div id="password1"></div> 
+        <div id="password2" ></div>
+        </div>
+        <div class="copy-container">
+        <button onclick="copy1()" class="copy hidden" id="copyBtn1">copy password1</button>
+        <button onclick="copy2()" class="copy hidden" id="copyBtn2">copy password2</button>
+        </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
